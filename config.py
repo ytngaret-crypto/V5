@@ -38,5 +38,5 @@ class Config:
             tmdb_api_key=os.getenv("TMDB_API_KEY", "").strip(),
             ocr_api_key=os.getenv("OCR_API_KEY", "").strip(),
             timezone=os.getenv("TIMEZONE", "Asia/Jakarta").strip(),
-            gemini_model=os.getenv("GEMINI_MODEL", "gemini-2.0-flash").strip(),
+            gemini_model=os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite").strip(),
         )
