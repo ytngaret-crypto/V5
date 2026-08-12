@@ -13,7 +13,7 @@ async def gemini(app, prompt, image_b64=None):
     key = app.cfg.gemini_api_key
     if not key:
         return "❌ GEMINI_API_KEY belum diisi di Railway Variables."
-    model = app.cfg.gemini_model or "gemini-2.0-flash"
+    model = app.cfg.gemini_model or "gemini-3.1-flash-lite"
     parts = [{"text": prompt}]
     if image_b64:
         parts.append({"inline_data": {"mime_type":"image/jpeg", "data":image_b64}})
